@@ -26,6 +26,7 @@ function debitMoney(){
 function updateBalance(type,amount){
     document.getElementById("balance").innerText = "₹" + balance.toFixed(2);
     let history = document.getElementById("history");
+
     if(history.innerText==="No transaction yet"){
         history.innerHTML=""; 
     }
