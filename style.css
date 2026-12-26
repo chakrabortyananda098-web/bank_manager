@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgb(202, 224, 245);
+    padding: 40px 15px;
+}
+.container{
+    background: white;
+    max-width: 500px;
+    margin:auto;
+    padding: 30px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0,0,0.1);
+}
+h1{
+    color: black;
+    margin-bottom: 25px;
+}
+p{
+    color: gray;
+    margin-bottom: 10px;
+}
+.balance{
+    background-color: #1e40af;
+    color:white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+.balance h1{
+    color: white;
+    margin-top: 15px;
+}
+
+.transaction{
+    margin-bottom: 30px;
+}
+
+input {
+    width:200px;
+    padding:13px;
+    margin:15px 0px;
+    border: 2px solid rgb(14, 5, 5);
+    border-radius: 9px;
+    font-size: 15px;
+}
+.buttons{
+    display: flex;
+    gap: 10px;
+}
+
+button{
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius:7px;
+    color:white;
+    cursor:pointer;
+    font-size: 16px;
+}
+
+.credit{
+    background: black;
+}
+.debit{
+    background: black;
+}
+button:hover{
+    opacity: 0.5;
+}
+
+.history li{
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    list-style: none;
+}

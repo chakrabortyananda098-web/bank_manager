@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Banking Software</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "container">
+        <h1>₹ BankManager ₹</h1>
+        <p> Debit and Credit</p>
+        <div class = "balance">
+            <h3>Available Balance</h3>
+            <h1 id="balance">₹0</h1>
+        </div>
+
+        <div class="transaction">
+            <h3>Manage money</h3>
+            <input type="number" id="amount" placeholder="Enter amount">
+            <div class="buttons">
+                <button class="credit" onclick="creditMoney()">Credit</button>
+                <button class="debit" onclick="debitMoney()">Debit</button>
+            </div>
+        </div>
+        
+        <div class="history">
+            <h3>Transaction history</h3>
+            <ul id="history">
+                <li>No transaction</li>
+            </ul>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
