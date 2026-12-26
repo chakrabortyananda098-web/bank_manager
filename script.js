@@ -31,7 +31,7 @@ function updateBalance(type,amount){
         history.innerHTML=""; 
     }
     let item = document.createElement("li");
-    item.innerText = type + ": ₹ " + amount.toFixed(2);
-    history.prepend(item);
+    item.innerText = type + ": ₹ " + amount.toFixed(2); //toFixed(n) formats a number to a n number of decimal places
+    history.prepend(item); //prepend() adds element before another item.
     document.getElementById("amount").value = "";
 }
