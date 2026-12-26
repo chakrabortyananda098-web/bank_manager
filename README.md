@@ -1,4 +1,4 @@
-# MyBank – Debit & Credit Management System
+# BankManager – Debit & Credit Management System
 
 A beginner-friendly banking management website built using HTML, CSS and JavaScript. This project lets users manage a simulated account balance through credit and debit operations.
 
@@ -33,7 +33,7 @@ bank_manager/
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone GITHUB_REPOSITORY_URL
    ```
 
 2. Open the project folder.
